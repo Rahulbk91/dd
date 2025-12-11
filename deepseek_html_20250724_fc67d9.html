@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhanudaya Model Secondary School - Quality education with courses in Science, Management, Hotel Management, Computer Science and more in Dumkibas, Nepal">
+  <title>Bhanudaya Model Secondary School | Dumkibas, Nepal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    .text-gradient {
+      background: linear-gradient(90deg, #e11d48 0%, #ea580c 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    
+    .course-card:hover .course-icon {
+      transform: scale(1.1);
+      color: #e11d48;
+    }
+    
+    .testimonial-card {
+      transition: all 0.3s ease;
+    }
+    
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(225, 29, 72, 0.1);
+    }
+    
+    @media (max-width: 768px) {
+      .hero-heading {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-yellow-50 to-red-50 text-gray-900">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md fixed top-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex items-center">
+          <div class="text-2xl font-extrabold text-gradient">BHANUDAYA</div>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="#home" class="hover:text-red-700 transition-colors">Home</a>
+          <a href="#courses" class="hover:text-red-700 transition-colors">Courses</a>
+          <a href="#facilities" class="hover:text-red-700 transition-colors">Facilities</a>
+          <a href="#gallery" class="hover:text-red-700 transition-colors">Gallery</a>
+          <a href="#testimonials" class="hover:text-red-700 transition-colors">Testimonials</a>
+          <a href="#contact" class="hover:text-red-700 transition-colors">Contact</a>
+        </div>
+        
+        <!-- Mobile menu button -->
+        <div class="md:hidden flex items-center">
+          <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-red-700 focus:outline-none">
+            <i data-feather="menu"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Home</a>
+        <a href="#courses" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Courses</a>
+        <a href="#facilities" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Facilities</a>
+        <a href="#gallery" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Gallery</a>
+        <a href="#testimonials" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Testimonials</a>
+        <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-red-50 hover:text-red-700">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-28 pb-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto bg-gradient-to-r from-yellow-400 to-red-600 py-16 rounded-xl shadow-xl text-white text-center">
+      <h1 class="hero-heading text-4xl sm:text-5xl font-extrabold uppercase mb-4 animate-pulse">Bhanudaya Model Secondary School</h1>
+      <p class="text-xl sm:text-2xl mt-4 font-semibold">Binayi Tribeni -01, Dumkibas</p>
+      <p class="mt-2 text-lg sm:text-xl italic">Quality Education for a Better Future</p>
+      <div class="mt-8">
+        <a href="#contact" class="inline-flex items-center bg-white text-red-700 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+          Apply Now <i data-feather="arrow-right" class="ml-2 w-5 h-5"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notice Banner -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+    <div class="bg-red-600 text-white text-center py-4 px-6 rounded-lg shadow-md animate-bounce">
+      <h2 class="text-xl sm:text-2xl font-bold">🎉 ADMISSION OPEN FOR CLASS 11</h2>
+      <p class="text-sm sm:text-base mt-1">Starting from Ashadh 15, 2082</p>
+    </div>
+  </div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Our Courses</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">We offer diverse programs to prepare students for successful careers in various fields</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Hotel Management -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Hotel Management" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="home" class="course-icon w-8 h-8 text-yellow-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Hotel Management</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Get hands-on experience in hospitality, food production, housekeeping, and front office services.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+              <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Management -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Management" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="briefcase" class="course-icon w-8 h-8 text-blue-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Management</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Learn business leadership, entrepreneurship, and accounting skills for your future enterprise.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Science -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Science" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="atom" class="course-icon w-8 h-8 text-green-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Science</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Deep dive into physics, biology, chemistry, and math for engineering or medical careers.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+              <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">Free Hostel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Computer Science -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Computer Science" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="code" class="course-icon w-8 h-8 text-purple-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Computer Science</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Learn software development, web technology, programming and computer applications.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Computer Engineering -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Computer Engineering" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="cpu" class="course-icon w-8 h-8 text-indigo-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Computer Engineering</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Integrate computer hardware, networks, and embedded systems with technical knowledge.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+              <span class="bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">New</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="h-48 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Education" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center mb-3">
+              <i data-feather="book-open" class="course-icon w-8 h-8 text-red-500 mr-3 transition-all"></i>
+              <h3 class="text-xl font-bold text-gray-800">Education</h3>
+            </div>
+            <p class="text-gray-600 mb-4">Train to become a qualified teacher with child development, pedagogy, and teaching practices.</p>
+            <div class="flex justify-between items-center">
+              <a href="#contact" class="text-sm font-medium text-red-600 hover:text-red-800 transition-colors">Learn more →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-12 bg-gradient-to-br from-white to-yellow-50 rounded-xl shadow-inner">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Our Facilities</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">State-of-the-art infrastructure to support quality education</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Facility 1 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-red-100 p-3 rounded-full mr-4">
+            <i data-feather="home" class="w-6 h-6 text-red-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Hotel Management Lab</h3>
+            <p class="text-gray-600">Fully equipped kitchen and hospitality training facilities</p>
+          </div>
+        </div>
+        
+        <!-- Facility 2 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-blue-100 p-3 rounded-full mr-4">
+            <i data-feather="cpu" class="w-6 h-6 text-blue-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">ICT & Science Labs</h3>
+            <p class="text-gray-600">Modern computer and science laboratories</p>
+          </div>
+        </div>
+        
+        <!-- Facility 3 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-green-100 p-3 rounded-full mr-4">
+            <i data-feather="book" class="w-6 h-6 text-green-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Library</h3>
+            <p class="text-gray-600">Well-stocked library with study spaces</p>
+          </div>
+        </div>
+        
+        <!-- Facility 4 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-yellow-100 p-3 rounded-full mr-4">
+            <i data-feather="users" class="w-6 h-6 text-yellow-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Hostel Facilities</h3>
+            <p class="text-gray-600">Safe and comfortable accommodation</p>
+          </div>
+        </div>
+        
+        <!-- Facility 5 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-purple-100 p-3 rounded-full mr-4">
+            <i data-feather="bus" class="w-6 h-6 text-purple-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Transportation</h3>
+            <p class="text-gray-600">School bus service for students</p>
+          </div>
+        </div>
+        
+        <!-- Facility 6 -->
+        <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow flex items-start">
+          <div class="bg-indigo-100 p-3 rounded-full mr-4">
+            <i data-feather="award" class="w-6 h-6 text-indigo-600"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg mb-1">Scholarships</h3>
+            <p class="text-gray-600">Merit-based financial support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-12">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Campus Gallery</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Explore our learning environment and facilities</p>
+      </div>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <a href="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Hotel Management Lab" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Computer Lab" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Science Lab" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Library" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Classroom" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Campus" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Hostel" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+        <a href="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Sports" class="w-full h-48 object-cover rounded-lg shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform transition-transform duration-300">
+        </a>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-12 bg-white rounded-xl shadow-inner">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Student Testimonials</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Hear from our students about their experiences</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+          <div class="flex items-center mb-4">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Bishwokarma" class="w-12 h-12 rounded-full object-cover border-2 border-red-500">
+            <div class="ml-4">
+              <h4 class="font-bold">Rahul Bishwokarma</h4>
+              <p class="text-sm text-gray-600">Computer Engineering</p>
+            </div>
+          </div>
+          <div class="flex mb-3">
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+          </div>
+          <p class="text-gray-700 italic">"Studying at Bhanudaya transformed my life. The teachers and labs are the best! I got hands-on experience that helped me secure a job immediately after graduation."</p>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+          <div class="flex items-center mb-4">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sita Sharma" class="w-12 h-12 rounded-full object-cover border-2 border-red-500">
+            <div class="ml-4">
+              <h4 class="font-bold">Sita Sharma</h4>
+              <p class="text-sm text-gray-600">Hotel Management</p>
+            </div>
+          </div>
+          <div class="flex mb-3">
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+          </div>
+          <p class="text-gray-700 italic">"The hotel management program gave me practical skills I use every day in my job at a 5-star hotel. The instructors have real industry experience."</p>
+        </div>
+        
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card bg-gray-50 p-6 rounded-xl shadow-md hover:shadow-lg transition-all">
+          <div class="flex items-center mb-4">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Rajesh Yadav" class="w-12 h-12 rounded-full object-cover border-2 border-red-500">
+            <div class="ml-4">
+              <h4 class="font-bold">Rajesh Yadav</h4>
+              <p class="text-sm text-gray-600">Science</p>
+            </div>
+          </div>
+          <div class="flex mb-3">
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+            <i data-feather="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+          </div>
+          <p class="text-gray-700 italic">"The science faculty is excellent and the free hostel facility helped me focus on my studies. I'm now pursuing engineering thanks to the strong foundation I got here."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-12">
+      <div class="text-center mb-8">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Our Location</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Visit our campus in Binayi Tribeni, Dumkibas</p>
+      </div>
+      
+      <div class="rounded-xl overflow-hidden shadow-lg">
+        <iframe class="w-full h-96" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.9113058470894!2d83.74642107540348!3d27.68880387620459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3996855b0a73463f%3A0x2b60763774a2280e!2sBhanudaya%20Model%20Secondary%20School!5e0!3m2!1sen!2snp!4v1720708880743!5m2!1sen!2snp" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12">
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <div class="grid md:grid-cols-2">
+          <!-- Contact Info -->
+          <div class="p-8 md:p-12 bg-gradient-to-br from-red-700 to-red-900 text-white">
+            <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+            
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-white bg-opacity-20 p-2 rounded-full mr-4">
+                  <i data-feather="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Email</h4>
+                  <p class="text-red-100">bhanudayahss071@gmail.com</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-white bg-opacity-20 p-2 rounded-full mr-4">
+                  <i data-feather="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Phone</h4>
+                  <p class="text-red-100">Principal: 9857088315</p>
+                  <p class="text-red-100">Science: 9849440186</p>
+                  <p class="text-red-100">Computer: 9815438822</p>
+                  <p class="text-red-100">Hotel Mgmt: 9857041558</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-white bg-opacity-20 p-2 rounded-full mr-4">
+                  <i data-feather="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Address</h4>
+                  <p class="text-red-100">Binayi Tribeni -01, Dumkibas, Nawalparasi, Nepal</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-white bg-opacity-20 p-2 rounded-full mr-4">
+                  <i data-feather="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Office Hours</h4>
+                  <p class="text-red-100">Sunday - Friday: 9:00 AM - 4:00 PM</p>
+                  <p class="text-red-100">Saturday: 10:00 AM - 2:00 PM</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8">
+              <h4 class="font-semibold mb-3">Follow Us</h4>
+              <div class="flex space-x-4">
+                <a href="#" class="bg-white bg-opacity-20 p-2 rounded-full hover:bg-opacity-30 transition-all">
+                  <i data-feather="facebook" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="bg-white bg-opacity-20 p-2 rounded-full hover:bg-opacity-30 transition-all">
+                  <i data-feather="twitter" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="bg-white bg-opacity-20 p-2 rounded-full hover:bg-opacity-30 transition-all">
+                  <i data-feather="instagram" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="bg-white bg-opacity-20 p-2 rounded-full hover:bg-opacity-30 transition-all">
+                  <i data-feather="youtube" class="w-5 h-5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="p-8 md:p-12">
+            <h3 class="text-2xl font-bold mb-6 text-gray-800">Apply Online</h3>
+            
+            <form class="space-y-4" action="submit.php" method="POST">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                  <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all">
+                </div>
+                
+                <div>
+                  <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                  <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all">
+                </div>
+              </div>
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all">
+                </div>
+                
+                <div>
+                  <label for="course" class="block text-sm font-medium text-gray-700 mb-1">Course Interest</label>
+                  <select id="course" name="course" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all">
+                    <option value="">Select Course</option>
+                    <option>Hotel Management</option>
+                    <option>Management</option>
+                    <option>Education</option>
+                    <option>Science</option>
+                    <option>Computer Science</option>
+                    <option>Computer Engineering</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                <textarea id="message" name="message" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all"></textarea>
+              </div>
+              
+              <button type="submit" class="w-full bg-red-700 text-white font-bold py-3 px-6 rounded-md hover:bg-red-800 transition-colors duration-300 flex items-center justify-center mt-6">
+                <span>Submit Application</span>
+                <i data-feather="arrow-right" class="w-5 h-5 ml-2"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4 text-gradient">BHANUDAYA</h3>
+          <p class="text-gray-400">Quality Education for a Better Future</p>
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <i data-feather="facebook" class="w-5 h-5"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <i data-feather="twitter" class="w-5 h-5"></i>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors">
+              <i data-feather="instagram" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="#courses" class="text-gray-400 hover:text-white transition-colors">Courses</a></li>
+            <li><a href="#facilities" class="text-gray-400 hover:text-white transition-colors">Facilities</a></li>
+            <li><a href="#gallery" class="text-gray-400 hover:text-white transition-colors">Gallery</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-4">Courses</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Hotel Management</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Management</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Science</a></li>
+            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Computer Science</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-bold mb-4">Contact</h4>
+          <address class="text-gray-400 not-italic">
+            Binayi Tribeni -01, Dumkibas<br>
+            Nawalparasi, Nepal<br><br>
+            <a href="mailto:bhanudayahss071@gmail.com" class="hover:text-white transition-colors">bhanudayahss071@gmail.com</a><br>
+            Principal: 9857088315
+          </address>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+        <p>© 2023 Bhanudaya Model Secondary School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Button -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="#contact" class="bg-red-700 text-white px-6 py-3 rounded-full shadow-lg hover:bg-red-800 transition-colors flex items-center animate-bounce">
+      <i data-feather="edit" class="w-5 h-5 mr-2"></i>
+      Apply Now
+    </a>
+  </div>
+
+  <!-- Lightbox for Gallery -->
+  <div id="lightbox" class="hidden fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full">
+      <button id="close-lightbox" class="absolute -top-12 right-0 text-white hover:text-red-400">
+        <i data-feather="x" class="w-8 h-8"></i>
+      </button>
+      <img id="lightbox-image" src="" alt="" class="w-full max-h-screen object-contain">
+    </div>
+  </div>
+
+  <script>
+    // Initialize Feather Icons
+    feather.replace();
+    
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    mobileMenuButton.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        mobileMenuButton.innerHTML = feather.icons.x.toSvg();
+      } else {
+        mobileMenu.classList.add('hidden');
+        mobileMenuButton.innerHTML = feather.icons.menu.toSvg();
+      }
+    });
+    
+    // Lightbox for Gallery
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightbox-image');
+    const closeLightbox = document.getElementById('close-lightbox');
+    
+    galleryItems.forEach(item => {
+      item.addEventListener('click', (e) => {
+        e.preventDefault();
+        const imgSrc = item.getAttribute('href');
+        const imgAlt = item.querySelector('img').getAttribute('alt');
+        lightboxImage.setAttribute('src', imgSrc);
+        lightboxImage.setAttribute('alt', imgAlt);
+        lightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    
+    closeLightbox.addEventListener('click', () => {
+      lightbox.classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    });
+    
+    // Close lightbox when clicking outside image
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+      }
+    });
+  </script>
+</body>
+
+</html>
